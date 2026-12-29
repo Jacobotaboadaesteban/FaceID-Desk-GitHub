@@ -1,6 +1,14 @@
 # FaceID-Desk
 
-Academic  project (2025) exploring 1:1 face verification with blink-based liveness checks. The prototype uses Python, OpenCV, InsightFace/ArcFace, and MediaPipe.
+Academic project (2025) exploring 1:1 face verification with blink-based liveness checks. The prototype uses Python, OpenCV, InsightFace/ArcFace, and MediaPipe.
+
+[![CI](https://github.com/Jacobotaboadaesteban/FaceID-Desk-GitHub/actions/workflows/ci.yml/badge.svg)](https://github.com/Jacobotaboadaesteban/FaceID-Desk-GitHub/actions/workflows/ci.yml)
+
+## Visual demo
+
+![Synthetic cosine similarity and eye geometry examples evaluated with the prototype's numerical helpers](./docs/offline-demo.svg)
+
+The diagram is computed from synthetic vectors and landmarks by the same numerical helpers used by the blink verification script. It does not show real faces or measure model accuracy. Run `python docs/render_demo.py` to regenerate it.
 
 ## What it does
 
@@ -22,6 +30,17 @@ Run the scripts from this directory in this order:
 4. `python jtaboad/verify.py` or `python jtaboad/verify_blink.py`
 
 The scripts expect a `data/` folder in this repository. They create it when collecting enrollment or negative samples.
+
+## Automated tests
+
+The numerical helpers can be tested independently of the webcam and pretrained models:
+
+```bash
+python -m pip install numpy
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions runs the nine offline tests on pushes and pull requests. The checks cover cosine similarity, zero vectors and eye geometry. Webcam capture, model inference and biometric performance still need separate evaluation.
 
 ## Biometric data
 
