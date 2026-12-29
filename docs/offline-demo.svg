@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="498" viewBox="0 0 1200 498" role="img" aria-labelledby="title">
+<title id="title">FaceID-Desk offline numerical example. Cosine similarities 0.949 and 0.000; eye aspect ratios 0.50 and 0.00. Synthetic geometry, no face data or performance claim.</title>
+<rect width="1200" height="498" rx="18" fill="#0c1521"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="34" y="46" font-size="17" font-weight="700" fill="#76d4b8" letter-spacing="2">FACEID-DESK    /    OFFLINE DEMO</text>
+<text x="34" y="82" font-size="30" font-weight="700" fill="#f3f8fa">From geometry to verification signals</text>
+<text x="1165" y="46" text-anchor="end" font-size="14" fill="#abbccd">Synthetic examples · no biometric data</text>
+<rect x="28" y="112" width="560" height="340" rx="14" fill="#152331" stroke="#314458"/>
+<rect x="612" y="112" width="560" height="340" rx="14" fill="#152331" stroke="#314458"/>
+<text x="54" y="152" fill="#e1ecf5" font-size="22" font-weight="700">1. Compare directions</text>
+<text x="54" y="183" fill="#9ab0c1" font-size="16">Cosine similarity of synthetic vectors</text>
+<g stroke="#354d5e" fill="none"><path d="M75 354H309M92 375V215"/><path d="M92 314H309M92 274H309M142 215V354M192 215V354M242 215V354M292 215V354" opacity=".7"/></g>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#80d5b9"/></marker><marker id="b" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#f2bc76"/></marker><marker id="c" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#96a9dc"/></marker></defs>
+<path d="M92 354H281" stroke="#80d5b9" stroke-width="3" marker-end="url(#a)"/>
+<path d="M92 354L269 295" stroke="#f2bc76" stroke-width="3" marker-end="url(#b)"/>
+<path d="M92 354V222" stroke="#96a9dc" stroke-width="3" marker-end="url(#c)"/>
+<circle cx="92" cy="354" r="4" fill="#e1ecf5"/>
+<text x="284" y="374" fill="#80d5b9" font-size="14">Reference</text>
+<text x="274" y="285" fill="#f2bc76" font-size="14">A</text>
+<text x="101" y="224" fill="#96a9dc" font-size="14">B</text>
+<text x="341" y="243" fill="#f2bc76" font-size="15">Sample A</text>
+<text x="341" y="283" fill="#f4f8fa" font-size="37" font-weight="700">0.949</text>
+<text x="341" y="321" fill="#96a9dc" font-size="15">Sample B</text>
+<text x="341" y="361" fill="#f4f8fa" font-size="37" font-weight="700">0.000</text>
+<text x="54" y="422" fill="#9ab0c1" font-size="15">Computed by cos() using NumPy.</text>
+<text x="638" y="152" fill="#e1ecf5" font-size="22" font-weight="700">2. Measure eye geometry</text>
+<text x="638" y="183" fill="#9ab0c1" font-size="16">Eye aspect ratio from six synthetic points</text>
+<rect x="638" y="206" width="508" height="91" rx="10" fill="#1e3341"/>
+<polygon points="676,251 709,218 775,218 808,251 775,284 709,284" fill="none" stroke="#90cdbc" stroke-width="2.5"/><circle cx="676" cy="251" r="5" fill="#b9ecd9"/><circle cx="709" cy="218" r="5" fill="#b9ecd9"/><circle cx="775" cy="218" r="5" fill="#b9ecd9"/><circle cx="808" cy="251" r="5" fill="#b9ecd9"/><circle cx="775" cy="284" r="5" fill="#b9ecd9"/><circle cx="709" cy="284" r="5" fill="#b9ecd9"/>
+<text x="847" y="243" fill="#b6c8d6" font-size="16">Open geometry</text>
+<text x="847" y="276" fill="#b9ecd9" font-size="27" font-weight="700">0.50</text>
+<path d="M676 251H808M709 218V284M775 218V284" stroke="#6b8494" stroke-dasharray="3 4"/>
+<rect x="638" y="308" width="508" height="80" rx="10" fill="#1e3341"/>
+<polygon points="676,348 709,348 775,348 808,348 775,348 709,348" fill="none" stroke="#90cdbc" stroke-width="2.5"/><circle cx="676" cy="348" r="5" fill="#b9ecd9"/><circle cx="709" cy="348" r="5" fill="#b9ecd9"/><circle cx="775" cy="348" r="5" fill="#b9ecd9"/><circle cx="808" cy="348" r="5" fill="#b9ecd9"/><circle cx="775" cy="348" r="5" fill="#b9ecd9"/><circle cx="709" cy="348" r="5" fill="#b9ecd9"/>
+<text x="847" y="340" fill="#b6c8d6" font-size="16">Closed geometry</text>
+<text x="847" y="373" fill="#b9ecd9" font-size="27" font-weight="700">0.00</text>
+<text x="638" y="422" fill="#9ab0c1" font-size="15">Computed by eye_aspect_ratio().</text>
+<text x="34" y="480" fill="#93aabb" font-size="14">Illustration of the prototype's numerical methods. No webcam, model inference, identity match, or accuracy evaluation.</text>
+</g></svg>
